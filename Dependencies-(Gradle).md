@@ -17,5 +17,7 @@ dependencies {
     implementation("net.axay:simplekotlinmail-client:VERSIONHERE")
     // if you want to receive emails:
     implementation("net.axay:simplekotlinmail-server:VERSIONHERE")
+    // if you want to use kotlinx.html inside of your email builders:
+    implementation("net.axay:simplekotlinmail-html:VERSIONHERE")
 }
 ```
