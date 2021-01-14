@@ -21,3 +21,5 @@ dependencies {
     implementation("net.axay:simplekotlinmail-html:VERSIONHERE")
 }
 ```
+
+Some dependencies of SimpleKotlinMail depend on slf4j, so you should include a logger like [slf4j-simple](https://mvnrepository.com/artifact/org.slf4j/slf4j-simple).
